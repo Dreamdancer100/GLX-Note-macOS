@@ -100,6 +100,73 @@ Try it free for 14 days with all features. After that you can still open and rea
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+### 📝 Languages and file types
+
+- **Syntax colours for more than 80 languages**, detected by file extension, switchable with one click
+- Quick choice in the Language menu: plain text, JSON, JavaScript, Python, HTML, CSS, XML, Markdown, PowerShell, Batch, SQL, PHP, C++, C#, Java, YAML, INI, Log
+- Plus, among others, TypeScript, C, SCSS, Less, MySQL, PostgreSQL, Shell (Bash), F#, Go, Rust, Ruby, Perl, Lua, Swift, Kotlin, Dart, Visual Basic, Objective-C, R, Scala, Diff, Dockerfile, GraphQL, CSV, TOML and registry files (.reg)
+- **25 own file type icons** in the tabs, e.g. for txt, log, md, json, js, ts, py, html, css, xml, ps1, bat, sh, sql, php, c, cpp, cs, h, java, yaml, ini, cfg and csv
+- Files up to **300 MB**
+
+### 🔤 18 encodings
+
+<details>
+<summary><b>Show all encodings</b></summary>
+
+UTF-8, UTF-8 with BOM, UTF-16 LE, UTF-16 BE, ANSI (Windows-1252, Western Europe), ISO-8859-1 (Latin-1), ISO-8859-15 (Latin-9, with €), OEM 850 (DOS, Western Europe), OEM 437 (DOS, USA), Windows-1250 (Central Europe), Windows-1251 (Cyrillic), KOI8-R (Cyrillic), Windows-1253 (Greek), Windows-1254 (Turkish), Shift-JIS (Japanese), GB2312 (Chinese, simplified), Big5 (Chinese, traditional), ASCII (7 bit)
+
+</details>
+
+- **Show as …:** read the file again with a different encoding when umlauts look wrong
+- **Convert to …:** keep the text and write it differently on the next save
+- Line endings **Mac/Unix (LF)** or **Windows (CRLF)**
+- If a character does not fit the chosen encoding, GLX Note offers to save as UTF-8
+
+### 📋 The menus
+
+| Menu | What's in it |
+|---|---|
+| File | New, Open, Recently opened, reopen closed tab, Reload, Save, Save as, Save copy as, Save all, Close, Close all, Show in Finder, Copy file path, Print |
+| Edit | Undo, Redo, Cut, Copy, Paste, Select all, duplicate line, delete line, move line up and down, join lines, comment and block comment, indent and outdent, UPPER, lower, Title Case, insert date and time |
+| Search | Find, Replace, Find next, Find previous, find selected text, select all occurrences, Find in files, Go to line, Go to matching bracket, bookmarks set, next, previous, clear all |
+| View | Word wrap, minimap, line numbers, show spaces and tabs, indent guides, toolbar, zoom, fold and unfold all, fold comments, design, font and editor |
+| Encoding | Show as, Convert to, line endings |
+| Language | Choose language, detect by extension, quick choice |
+| Tools | Format and minify JSON, format XML, format document (JS, HTML, CSS), sort lines A–Z and Z–A, remove duplicate and empty lines, trim trailing spaces, Base64 and URL encode and decode, checksums (SHA-1, SHA-256, SHA-512), statistics, Markdown preview |
+| Help | Help (F1), keyboard shortcuts, What's new, updates, license, feedback, About GLX Note |
+
+### 🔎 Find and replace in files
+
+- Search whole folders with sub-folders and a file filter, also with regular expressions
+- Results as a clickable list
+- Every file is backed up before replacing
+
+### 🔖 Writing comfort
+
+- Tabs for any number of files, reorder by dragging
+- **Session:** on the next start all tabs are back, even unsaved texts
+- Multiple cursors and column selection, code folding, bracket pairs
+- **Bookmarks** by double-clicking the line number, each in its own colour matching the design
+- A click on a line number selects exactly that line
+- Print with syntax colours
+
+### ⚙️ Settings
+
+- **12 designs** that also colour the syntax: GLX Neon, Dark, Light, Black, Ocean, Forest, Sunset, Ruby, Sand, Lavender, Silver shell, High contrast
+- Font, display, indentation, defaults for new files (encoding and line endings), session, "Recently opened" list
+- **Languages:** German and English
+- Help in the app with search (F1)
+
+### 🔗 Works together with
+
+- **GLX Note for Windows**: the Windows version with the same features
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - macOS 11 or newer

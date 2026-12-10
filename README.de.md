@@ -100,6 +100,73 @@ DMG öffnen und „GLX Note“ in den Ordner Programme ziehen. Einstellungen und
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+### 📝 Sprachen und Dateitypen
+
+- **Syntax-Farben für über 80 Sprachen**, erkannt an der Dateiendung, mit einem Klick umstellbar
+- Schnellwahl im Menü Sprache: Normaler Text, JSON, JavaScript, Python, HTML, CSS, XML, Markdown, PowerShell, Batch, SQL, PHP, C++, C#, Java, YAML, INI, Log
+- Dazu unter anderem TypeScript, C, SCSS, Less, MySQL, PostgreSQL, Shell (Bash), F#, Go, Rust, Ruby, Perl, Lua, Swift, Kotlin, Dart, Visual Basic, Objective-C, R, Scala, Diff, Dockerfile, GraphQL, CSV, TOML und Registrierungsdateien (.reg)
+- **25 eigene Dateityp-Symbole** im Reiter, z. B. für txt, log, md, json, js, ts, py, html, css, xml, ps1, bat, sh, sql, php, c, cpp, cs, h, java, yaml, ini, cfg und csv
+- Dateien bis **300 MB**
+
+### 🔤 18 Kodierungen
+
+<details>
+<summary><b>Alle Kodierungen anzeigen</b></summary>
+
+UTF-8, UTF-8 mit BOM, UTF-16 LE, UTF-16 BE, ANSI (Windows-1252, Westeuropa), ISO-8859-1 (Latin-1), ISO-8859-15 (Latin-9, mit €), OEM 850 (DOS, Westeuropa), OEM 437 (DOS, USA), Windows-1250 (Mitteleuropa), Windows-1251 (Kyrillisch), KOI8-R (Kyrillisch), Windows-1253 (Griechisch), Windows-1254 (Türkisch), Shift-JIS (Japanisch), GB2312 (Chinesisch, vereinfacht), Big5 (Chinesisch, traditionell), ASCII (7 Bit)
+
+</details>
+
+- **Anzeigen als …:** Datei mit einer anderen Kodierung neu einlesen, wenn Umlaute falsch aussehen
+- **Umwandeln in …:** Text behalten und beim nächsten Speichern anders schreiben
+- Zeilenende **Mac/Unix (LF)** oder **Windows (CRLF)**
+- Passt ein Zeichen nicht in die gewählte Kodierung, bietet GLX Note Speichern als UTF-8 an
+
+### 📋 Die Menüs
+
+| Menü | Was drin ist |
+|---|---|
+| Datei | Neu, Öffnen, Zuletzt geöffnet, geschlossenen Reiter wieder öffnen, Neu laden, Speichern, Speichern unter, Kopie speichern unter, Alle speichern, Schließen, Alle schließen, Im Finder zeigen, Dateipfad kopieren, Drucken |
+| Bearbeiten | Rückgängig, Wiederholen, Ausschneiden, Kopieren, Einfügen, Alles markieren, Zeile duplizieren, löschen, nach oben und unten schieben, Zeilen verbinden, Kommentar und Blockkommentar, Ein- und Ausrücken, GROSS, klein, Wortanfänge groß, Datum und Uhrzeit einfügen |
+| Suchen | Suchen, Ersetzen, Weitersuchen, Rückwärts suchen, markierten Text weitersuchen, alle Vorkommen markieren, In Dateien suchen, Gehe zu Zeile, zur passenden Klammer, Lesezeichen setzen, vor, zurück, alle löschen |
+| Ansicht | Zeilenumbruch, Minikarte, Zeilennummern, Leerzeichen und Tabs zeigen, Einrückungslinien, Werkzeugleiste, Zoom, alles zu- und aufklappen, Kommentare zuklappen, Design, Schrift und Editor |
+| Kodierung | Anzeigen als, Umwandeln in, Zeilenende |
+| Sprache | Sprache wählen, nach Dateiendung erkennen, Schnellwahl |
+| Werkzeuge | JSON formatieren und verdichten, XML formatieren, Dokument formatieren (JS, HTML, CSS), Zeilen sortieren A–Z und Z–A, doppelte und leere Zeilen entfernen, Leerzeichen am Zeilenende entfernen, Base64 und URL kodieren und dekodieren, Prüfsummen (SHA-1, SHA-256, SHA-512), Statistik, Markdown-Vorschau |
+| Hilfe | Hilfe (F1), Tastenkürzel, Was ist neu, Updates, Lizenz, Feedback, Über GLX Note |
+
+### 🔎 In Dateien suchen und ersetzen
+
+- Ganze Ordner mit Unterordnern und Dateifilter durchsuchen, auch mit regulären Ausdrücken
+- Treffer als anklickbare Liste
+- Vor dem Ersetzen wird jede Datei gesichert
+
+### 🔖 Komfort beim Schreiben
+
+- Reiter für beliebig viele Dateien, Umsortieren per Ziehen
+- **Sitzung:** Beim nächsten Start sind alle Reiter wieder da, auch ungespeicherte Texte
+- Mehrfach-Cursor und Spaltenauswahl, Codefaltung, Klammerpaare
+- **Lesezeichen** per Doppelklick auf die Zeilennummer, jedes in einer eigenen Farbe passend zum Design
+- Klick auf eine Zeilennummer markiert genau diese Zeile
+- Drucken mit Syntax-Farben
+
+### ⚙️ Einstellungen
+
+- **12 Designs**, die auch die Syntax-Farben einfärben: GLX Neon, Dunkel, Hell, Schwarz, Ozean, Wald, Abendrot, Rubin, Sand, Lavendel, Silbermuschel, Hoher Kontrast
+- Schrift, Anzeige, Einrückung, Vorgaben für neue Dateien (Kodierung und Zeilenende), Sitzung, Liste "Zuletzt geöffnet"
+- **Sprachen:** Deutsch und Englisch
+- Hilfe im Programm mit Suche (F1)
+
+### 🔗 Passt zusammen mit
+
+- **GLX Note für Windows**: die Windows-Fassung mit gleichem Funktionsumfang
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Systemanforderungen
 
 - macOS 11 oder neuer
