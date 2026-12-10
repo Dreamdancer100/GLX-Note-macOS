@@ -119,6 +119,25 @@ For support: **info@glx-tools.de**
 
 ---
 
+<!-- glx-family:start -->
+## 🧭 The GLX program family
+
+GLX Note macOS belongs to these GLX program groups:
+
+**GLX Note** · [show group](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-note&type=repositories)
+- [GLX Note](https://github.com/Dreamdancer100/GLX-Note) – fast text editor for Windows with syntax highlighting
+
+**macOS** · [show group](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-macos&type=repositories)
+- [GLX macOS Remote Basis](https://github.com/Dreamdancer100/GLX-Remote-macOS) – remote support from your Mac
+- [GLX Remote macOS Client](https://github.com/Dreamdancer100/GLX-Remote-macOS-Client) – free Mac app to receive remote help
+- [GLX SFTP macOS](https://github.com/Dreamdancer100/GLX-SFTP-macOS) – SFTP, SSH, FTP and FTPS client for macOS
+- [GLX Radio macOS](https://github.com/Dreamdancer100/GLX-Radio-macOS) – internet radio player for macOS
+
+🔎 [All GLX programs on GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
+<!-- glx-family:end -->
+
+---
+
 ## 📄 License
 
 Copyright © 2026 GLX Tools – Gordon Lehmann. All rights reserved.  
